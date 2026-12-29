@@ -6,11 +6,9 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Dhruv
 last_name: Sarkar
 email: dhruv.sarkar223@gmail.com
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
+description: > # folded site description
   Dhruv Sarkar is an incoming graduate student at MIT, advised by Prof. Ramesh Raskar.
   His research spans sequential decision-making, interactive learning, and machine learning theory.
-footer_text: >
-  Research in machine learning, sequential decision-making, and stochastic optimization.
 keywords: Dhruv Sarkar, machine learning, reinforcement learning, online learning, bandits, stochastic optimization, MIT
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🧠 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)

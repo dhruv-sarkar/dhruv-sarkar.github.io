@@ -1387,8 +1387,10 @@ ninja-keys::part(ninja-input-wrapper) {
     border: 1px solid var(--global-theme-color);
     border-radius: 0.35rem;
     color: var(--global-theme-color);
+    cursor: pointer;
     font-size: 0.9rem;
     font-weight: 600;
+    list-style: none;
     text-decoration: none;
 
     &:hover,
@@ -1396,6 +1398,15 @@ ninja-keys::part(ninja-input-wrapper) {
       color: var(--global-theme-color);
       opacity: 0.85;
     }
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+  }
+
+  .contact-address {
+    margin: 0.7rem 0 0;
+    overflow-wrap: anywhere;
   }
 }
 
