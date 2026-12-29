@@ -19,6 +19,7 @@ profile:
 
 news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
+social: true # includes social and CV icons at the bottom of the page
 ---
 
 I am a graduate student at the **Massachusetts Institute of Technology**, where I am advised by [Prof. Ramesh Raskar](https://www.media.mit.edu/people/raskar/overview/). I am broadly interested in building principled learning systems that can make reliable decisions, adapt through interaction, and align with human objectives.

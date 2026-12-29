@@ -250,26 +250,6 @@ ul.task-list input[type="checkbox"] {
   opacity: 0.95;
 }
 
-.navbar-cv-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.3rem 0.65rem;
-  border: 1px solid var(--global-divider-color);
-  border-radius: 0.4rem;
-  color: var(--global-text-color);
-  font-size: 0.9rem;
-  font-weight: 600;
-  text-decoration: none;
-
-  &:hover,
-  &:focus {
-    border-color: var(--global-theme-color);
-    color: var(--global-theme-color);
-    text-decoration: none;
-  }
-}
-
 .navbar #light-toggle {
   margin-left: 0.9rem;
 }
