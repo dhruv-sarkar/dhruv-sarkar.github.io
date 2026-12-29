@@ -1,7 +1,12 @@
 {% if site.footer_fixed %}
   <footer class="fixed-bottom" role="contentinfo">
     <div class="container mt-0 footer-meta">
-      <span>&copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}.</span>
+      <span
+        >&copy; Copyright {{ site.time | date: '%Y' }}
+        {{ site.first_name -}}
+        {%- if site.middle_name %} {{ site.middle_name }}{% endif %}
+        {{ site.last_name }}.</span
+      >
       {% if site.impressum_path %}
         <span><a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.</span>
       {% endif %}
@@ -17,7 +22,12 @@
     {% endif %}
 
     <div class="container footer-meta">
-      <span>&copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}.</span>
+      <span
+        >&copy; Copyright {{ site.time | date: '%Y' }}
+        {{ site.first_name -}}
+        {%- if site.middle_name %} {{ site.middle_name }}{% endif %}
+        {{ site.last_name }}.</span
+      >
       {% if site.impressum_path %}
         <span><a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.</span>
       {% endif %}
