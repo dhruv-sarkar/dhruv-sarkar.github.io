@@ -439,6 +439,19 @@ ul.task-list input[type="checkbox"] {
 }
 
 // Footer
+footer .footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: 1.75rem;
+  row-gap: 0.35rem;
+
+  > span {
+    color: inherit;
+  }
+}
+
 footer.fixed-bottom {
   background-color: var(--global-footer-bg-color);
   font-size: 0.75rem;
